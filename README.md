@@ -1,6 +1,6 @@
 # bytewatcher0x
 
-I’m a self-taught Linux user focused on desktop security. I use secureblue and explore how to make a hardened desktop practical for everyday work.
+I independently research Linux desktop security, with a particular interest in system hardening, access control and privacy. My current focus is on secureblue and the Fedora ecosystem.
 
 ## Questions behind my projects
 
