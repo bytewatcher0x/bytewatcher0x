@@ -1,16 +1,13 @@
-## Hi there 👋
+# bytewatcher0x
 
-<!--
-**bytewatcher0x/bytewatcher0x** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I’m a self-taught Linux user focused on desktop security. I use secureblue and explore how to make a hardened desktop practical for everyday work.
 
-Here are some ideas to get you started:
+## Questions behind my projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **SELinux** · When an application is denied access, what can the audit log tell me about the decision?
+- **USBGuard** · How can I allow a specific USB device for one task while keeping unfamiliar devices blocked?
+- **Desktop privacy** · Can I use a camera and microphone for a call and automatically revoke access when I lock the screen?
+
+## Responsible disclosure
+
+I report potential security issues privately to open source maintainers. I keep unpublished findings and private discussions confidential.
